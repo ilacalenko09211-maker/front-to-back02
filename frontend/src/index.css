@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #1a1b26;
+  color: #c0caf5;
+  min-height: 100vh;
+}
+a {
+  color: #7aa2f7;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+input, button, textarea {
+  font: inherit;
+}
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.card {
+  background: #24283b;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid #3b4261;
+}
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #7aa2f7;
+  color: #1a1b26;
+  font-weight: 600;
+}
+.btn:hover {
+  background: #89b4fa;
+}
+.btn-danger {
+  background: #f7768e;
+  color: #1a1b26;
+}
+.btn-danger:hover {
+  background: #ff9eab;
+}
+.btn-ghost {
+  background: transparent;
+  color: #7aa2f7;
+  border: 1px solid #7aa2f7;
+}
+.btn-ghost:hover {
+  background: rgba(122, 162, 247, 0.15);
+}
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #a9b1d6;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #3b4261;
+  border-radius: 6px;
+  background: #1a1b26;
+  color: #c0caf5;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #7aa2f7;
+}
+nav {
+  background: #16161e;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #3b4261;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+nav a {
+  color: #c0caf5;
+}
+nav .user {
+  color: #a9b1d6;
+  font-size: 0.9rem;
+}
+.error {
+  color: #f7768e;
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+.success {
+  color: #9ece6a;
+}
